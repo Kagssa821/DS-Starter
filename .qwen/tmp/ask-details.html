@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cards Plan Approval — Details</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      color: #222;
+      background: #fafafa;
+      padding: 32px 24px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 24px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #111;
+    }
+    h2 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-top: 32px;
+      margin-bottom: 12px;
+      color: #222;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 8px;
+    }
+    h3 {
+      font-size: 16px;
+      font-weight: 600;
+      margin-top: 24px;
+      margin-bottom: 8px;
+      color: #333;
+    }
+    p {
+      margin-bottom: 12px;
+    }
+    ul, ol {
+      margin-bottom: 12px;
+      padding-left: 24px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    .option {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+    .option-title {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #111;
+    }
+    .option-recommended {
+      background: #f0f9ff;
+      border-color: #0284c7;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-left: 8px;
+      vertical-align: middle;
+    }
+    .badge-recommended {
+      background: #0284c7;
+      color: #fff;
+    }
+    .badge-alternative {
+      background: #e5e5e5;
+      color: #555;
+    }
+    .impact {
+      background: #fefce8;
+      border-left: 3px solid #ca8a04;
+      padding: 12px 16px;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+    .risk {
+      background: #fef2f2;
+      border-left: 3px solid #dc2626;
+      padding: 12px 16px;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+    .recommendation {
+      background: #f0fdf4;
+      border-left: 3px solid #16a34a;
+      padding: 16px 20px;
+      margin: 24px 0;
+      font-size: 15px;
+    }
+    .recommendation-title {
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #15803d;
+    }
+    code {
+      background: #f3f4f6;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-size: 13px;
+      font-family: 'SF Mono', Monaco, Consolas, monospace;
+    }
+    .context-box {
+      background: #f9fafb;
+      border: 1px solid #e5e7eb;
+      border-radius: 6px;
+      padding: 16px;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 10px 12px;
+      text-align: left;
+    }
+    th {
+      background: #f5f5f5;
+      font-weight: 600;
+    }
+    .summary-list {
+      list-style: none;
+      padding: 0;
+    }
+    .summary-list li {
+      padding: 8px 0;
+      border-bottom: 1px solid #eee;
+    }
+    .summary-list li:last-child {
+      border-bottom: none;
+    }
+  </style>
+</head>
+<body>
+  <h1>Cards Plan Approval — Details</h1>
+  <p>This page explains the approval question for the Cards implementation plan. Read this before you choose an option.</p>
+
+  <h2>Background</h2>
+  <p>You asked the AI to implement a Card component from a Figma design. The Figma node (238:2547) shows a card with two internal layouts:</p>
+  <ul>
+    <li><strong>Default Card</strong> — A listing card with an image, location text, price, rating, and a heart icon for favorites.</li>
+    <li><strong>Reservation Card</strong> — A booking summary with price breakdown, date inputs, guest count, and a gradient "Reserve" button.</li>
+  </ul>
+  <p>The AI wrote a plan at <code>docs/plans/components/Cards.md</code>. The plan proposes two separate components: <code>ListingCard</code> and <code>ReservationCard</code>. You must approve this plan before the AI writes code.</p>
+
+  <div class="context-box">
+    <strong>Plan status:</strong> review-required (revision 1)<br>
+    <strong>Open questions:</strong> 0 (all resolved)<br>
+    <strong>Facts complete:</strong> true<br>
+    <strong>Components:</strong> ListingCard, ReservationCard
+  </div>
+
+  <h2>The Question</h2>
+  <p>The AI asks: <strong>"Approve revision 1 of the Cards plan?"</strong></p>
+  <p>You have two options:</p>
+
+  <div class="option option-recommended">
+    <div class="option-title">
+      Option 1: Approve revision 1
+      <span class="badge badge-recommended">RECOMMENDED</span>
+    </div>
+    <p><strong>What this means:</strong> You accept the plan as written. The AI will create two new component folders:</p>
+    <ul>
+      <li><code>src/components/ListingCard/</code> — with ListingCard.tsx, ListingCard.css, ListingCard.stories.tsx</li>
+      <li><code>src/components/ReservationCard/</code> — with ReservationCard.tsx, ReservationCard.css, ReservationCard.stories.tsx</li>
+    </ul>
+    <p><strong>What happens next:</strong></p>
+    <ol>
+      <li>The AI sets <code>status: approved</code> in the plan file.</li>
+      <li>The AI writes the component code (TSX, CSS, stories).</li>
+      <li>The AI runs verification commands: <code>pnpm typecheck</code>, <code>pnpm ds:guard</code>, <code>pnpm ai:check</code>, <code>pnpm ai:verify</code>.</li>
+      <li>The AI reports the results. If checks pass, the components are ready for visual review in Storybook.</li>
+    </ol>
+    <p><strong>Scope of changes:</strong></p>
+    <ul>
+      <li>Two new components (6 new files total).</li>
+      <li>No changes to existing components (Button, Card, etc.).</li>
+      <li>The existing <code>src/components/Card/</code> starter remains unchanged.</li>
+      <li>The Reserve button in ReservationCard uses the existing Button component with a gradient style override.</li>
+    </ul>
+  </div>
+
+  <div class="option">
+    <div class="option-title">
+      Option 2: Change something
+      <span class="badge badge-alternative">ALTERNATIVE</span>
+    </div>
+    <p><strong>What this means:</strong> You want to modify the plan before approval. The AI will ask what you want to change.</p>
+    <p><strong>Common reasons to choose this:</strong></p>
+    <ul>
+      <li>You want one combined Card component with a <code>cardType</code> prop instead of two separate components.</li>
+      <li>You want different prop names (e.g., <code>location</code> instead of <code>title</code>).</li>
+      <li>You want to exclude certain elements (e.g., no carousel dots).</li>
+      <li>You want to use a different token mapping (e.g., separate tokens for #717171 and #5E5E5E).</li>
+      <li>You want the Reserve button to be a styled div instead of using the Button component.</li>
+    </ul>
+    <p><strong>What happens next:</strong></p>
+    <ol>
+      <li>You tell the AI what to change.</li>
+      <li>The AI updates the plan and increments the revision number (revision 2).</li>
+      <li>The AI asks for approval again.</li>
+      <li>Only after you approve the revised plan does the AI write code.</li>
+    </ol>
+  </div>
+
+  <h2>Key Decisions Already Made</h2>
+  <p>During the planning phase, you answered three questions. These decisions are locked into the plan:</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Question</th>
+        <th>Your Answer</th>
+        <th>Impact</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Card structure: one or two components?</td>
+        <td>Two separate components</td>
+        <td>ListingCard and ReservationCard are independent. They have different props and layouts. They do not share a parent component.</td>
+      </tr>
+      <tr>
+        <td>Reserve button: use Button or styled div?</td>
+        <td>Use the Button component</td>
+        <td>The Reserve button reuses the existing Button component. It gets a gradient background via the <code>style</code> prop. This preserves Button's accessibility features (focus ring, disabled state, keyboard handling).</td>
+      </tr>
+      <tr>
+        <td>Text colors: one or two tokens?</td>
+        <td>One token for both</td>
+        <td>Both #717171 (labels) and #5E5E5E (descriptions) map to <code>--color-text-secondary</code>. This simplifies the token system. The visual difference is minor.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>What You Get</h2>
+  <h3>ListingCard</h3>
+  <p>A clickable card that displays a property listing. It shows:</p>
+  <ul>
+    <li>Cover image (or placeholder)</li>
+    <li>Heart icon for favoriting (toggle button with <code>aria-pressed</code>)</li>
+    <li>Location name (bold)</li>
+    <li>Subtitle (e.g., "Yosemite National Park")</li>
+    <li>Date range (e.g., "Oct 23 - 28")</li>
+    <li>Star rating (e.g., "4.91" with star icon)</li>
+    <li>Price per night (e.g., "$289 night")</li>
+    <li>Carousel dots (image pagination indicator)</li>
+  </ul>
+  <p><strong>Props:</strong> <code>image</code>, <code>title</code>, <code>subtitle</code>, <code>dates</code>, <code>price</code>, <code>rating</code>, <code>favorite</code>, <code>onFavorite</code>, <code>onClick</code></p>
+
+  <h3>ReservationCard</h3>
+  <p>A booking summary card. It shows:</p>
+  <ul>
+    <li>Original price (strikethrough) and current price (bold)</li>
+    <li>Star rating and review count</li>
+    <li>Check-in and check-out dates</li>
+    <li>Guest count</li>
+    <li>Gradient "Reserve" button (uses Button component)</li>
+    <li>Price breakdown (nights, discount, cleaning fee, service fee)</li>
+    <li>Total price</li>
+    <li>Disclaimer text ("You won't be charged yet")</li>
+  </ul>
+  <p><strong>Props:</strong> <code>originalPrice</code>, <code>price</code>, <code>rating</code>, <code>reviews</code>, <code>checkIn</code>, <code>checkOut</code>, <code>guests</code>, <code>lineItems</code>, <code>total</code>, <code>note</code>, <code>onReserve</code></p>
+
+  <h2>Impact and Risks</h2>
+
+  <div class="impact">
+    <strong>Impact if you approve:</strong>
+    <ul style="margin-top: 8px; margin-bottom: 0;">
+      <li>Two new components appear in Storybook under "Components → ListingCard" and "Components → ReservationCard".</li>
+      <li>You can use these components in pages or other compositions.</li>
+      <li>The existing Card starter remains available. You can delete it later if you do not need it.</li>
+      <li>The Button component is not modified. It already supports the <code>style</code> prop for the gradient override.</li>
+    </ul>
+  </div>
+
+  <div class="risk">
+    <strong>Risks:</strong>
+    <ul style="margin-top: 8px; margin-bottom: 0;">
+      <li><strong>Visual mismatch:</strong> The AI builds from Figma facts, but font rendering and spacing may differ slightly between Figma and the browser. You must review the components in Storybook and confirm they match your expectations.</li>
+      <li><strong>SVG icons:</strong> The heart and star icons are inline JSX. If you need to change their appearance later, you must edit the component code.</li>
+      <li><strong>Gradient token:</strong> The Reserve button uses <code>--gradient-card-1</code>. This token was imported from Figma. If you change the design in Figma, you must re-run <code>pnpm ds:figma</code> to update the token.</li>
+      <li><strong>No interactive date picker:</strong> The check-in/check-out fields are display-only (text). They are not real date picker inputs. If you need interactive date selection, you must build that separately.</li>
+    </ul>
+  </div>
+
+  <h2>Recommendation</h2>
+  <div class="recommendation">
+    <div class="recommendation-title">Recommendation: Approve revision 1</div>
+    <p>The plan is complete and matches your earlier decisions. All questions are resolved. The scope is clear. The token mappings use your approved color roles. The components follow the project's patterns (forwardRef, data-testid, semantic tokens only).</p>
+    <p><strong>Reasons:</strong></p>
+    <ul>
+      <li>The two-component structure matches the Figma design. The Default Card and Reservation Card have different content and layouts. Separate components are cleaner than one component with conditional rendering.</li>
+      <li>Using the Button component for the Reserve button preserves accessibility. The Button already has focus management, keyboard handling, and disabled state logic. You avoid duplicating that code.</li>
+      <li>Mapping both #717171 and #5E5E5E to one token simplifies the design system. The visual difference is small. If you need finer control later, you can add a new token without breaking existing code.</li>
+      <li>The plan includes verification steps. The AI will run typecheck, ds:guard, ai:check, and ai:verify. If any check fails, the AI will fix the issue before reporting completion.</li>
+    </ul>
+    <p><strong>Choose "Change something" only if:</strong></p>
+    <ul>
+      <li>You want a different component structure (e.g., one Card with variants).</li>
+      <li>You want different prop names or types.</li>
+      <li>You want to exclude or add elements.</li>
+      <li>You want different token mappings.</li>
+    </ul>
+  </div>
+
+  <h2>Summary</h2>
+  <ul class="summary-list">
+    <li><strong>Approve revision 1</strong> → The AI builds two components (ListingCard, ReservationCard) as planned. You review them in Storybook afterward.</li>
+    <li><strong>Change something</strong> → You tell the AI what to modify. The AI revises the plan and asks for approval again.</li>
+  </ul>
+  <p>The plan file is at <code>docs/plans/components/Cards.md</code>. You can read it for full details. The AI will not start coding until you approve.</p>
+</body>
+</html>
