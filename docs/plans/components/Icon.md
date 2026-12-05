@@ -1,10 +1,10 @@
 ---
 kind: component
 component: Icon
-revision: 2
+revision: 3
 status: approved
-source_kind: starter-spec
-source_ref: docs/plans/components/Icon.md
+source_kind: figma
+source_url: https://www.figma.com/design/A55ar73zo2RFE6QUOLX8Ad/Airbnb-UI-Kit--Community-?node-id=322-2371&m=dev
 facts_complete: true
 open_questions: 0
 user_open_questions: 0
