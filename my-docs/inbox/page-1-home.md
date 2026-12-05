@@ -29,7 +29,7 @@ Part 4 is not in Figma. Figma shows what a thing looks like, not what it does, s
 3. Destinations for you: 4 destinations cards in one row. Each card: title "Destination", a picture, destination description, "Checks more ->"
 4. Popular Seoul neighborhoods: title "Popular Seoul neighborhoods", 4 chips "Hotels" (selected), "Motel", "Guesthouse", "Resort", 4 stay cards in 1 rows of 4 (picture, heart, picture dots, place, area, dates, price, rating)
 5. Popular Kuala Lumpur neighborhoods: title "Popular Kuala Lumpur neighborhoods", 4 chips "Hotels" (selected), "Motel", "Guesthouse", "Resort", 4 stay cards in 1 rows of 4 (picture, heart, picture dots, place, area, dates, price, rating)
-6. Popular Fukuoka neighborhoods: title "Popular Seoul neighborhoods", 4 chips "Hotels" (selected), "Motel", "Guesthouse", "Resort", 4 stay cards in 1 rows of 4 (picture, heart, picture dots, place, area, dates, price, rating)
+6. Popular Fukuoka neighborhoods: title "Popular Fukuoka neighborhoods", 4 chips "Hotels" (selected), "Motel", "Guesthouse", "Resort", 4 stay cards in 1 rows of 4 (picture, heart, picture dots, place, area, dates, price, rating)
 5. Inspiration: title "Inspiration for future getaways", 8 tabs "Popular" (selected), "Arts & culture", "Beach", "Mountains", "Outdoors", "Things to do", "Travel tips & inspiration", "Airbnb-friendly apartments", 17 place links in 6 columns, button "Show more"
 6. Footer: 3 link columns "Support", "Hosting", "Airbnb". Bottom line: "© 2026 Airbnb, Inc.", "Privacy", "Terms", "Your Privacy Choices", "English (US)", "₩ KRW", 3 social icons
 
