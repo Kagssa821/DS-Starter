@@ -28,21 +28,46 @@
   position: absolute;
   top: calc(var(--spacing) * 4);
   right: calc(var(--spacing) * 4);
-  width: calc(var(--spacing) * 6);
-  height: calc(var(--spacing) * 6);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  cursor: pointer;
+  width: 24px;
+  height: 24px;
 }
 
-.ds-listing-card__heart:focus-visible {
-  outline: var(--border-width-thick) solid var(--color-primary);
-  outline-offset: var(--border-width-thin);
-  border-radius: var(--radius-full);
+.ds-listing-card__heart button {
+  all: unset;
+  display: block;
+  cursor: pointer;
+  width: 24px;
+  height: 24px;
+  min-height: 0;
+  max-width: 24px;
+  max-height: 24px;
+  box-sizing: border-box;
+}
+
+.ds-listing-card__heart button::before,
+.ds-listing-card__heart button::after {
+  display: none !important;
+  content: none !important;
+}
+
+.ds-listing-card__heart button:hover,
+.ds-listing-card__heart button:focus,
+.ds-listing-card__heart button:focus-visible,
+.ds-listing-card__heart button:active {
+  all: unset;
+  display: block;
+  cursor: pointer;
+  width: 24px;
+  height: 24px;
+  min-height: 0;
+  max-width: 24px;
+  max-height: 24px;
+  box-sizing: border-box;
+}
+
+.ds-listing-card__heart button svg {
+  display: block;
+  pointer-events: none;
 }
 
 /* ── Carousel dots ── */

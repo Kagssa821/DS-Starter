@@ -95,4 +95,7 @@ Acceptance scenarios:
 - Q: ReservationCard — no kit part for booking card → Build from Figma, node 238-2547 (chosen in chat)
 - Q: What brand voice and tone? → Friendly and helpful (chosen in chat)
 - Q: What features or pages are out of scope? → Left blank for now (chosen in chat)
-- Q: What is the name of this website? → Leave it unnamed for now (chosen in chat)
+- Q: What is the name of this website? → Airbnb Clone (chosen in chat)
+- Q: What features or pages are out of scope? → Nothing out of scope (chosen in chat)
+- Q: Host name in Highlights → Show "Host" as a generic label (chosen in chat)
+- Q: Main action color / text colors → Resolved by Figma tokens (chosen in chat)

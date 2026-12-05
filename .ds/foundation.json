@@ -12,12 +12,12 @@
     }
   ],
   "counts": {
-    "primitive": 20,
-    "layout": 57,
+    "primitive": 21,
+    "layout": 61,
     "semantic": 16
   },
   "bySource": {
-    "declared": 58,
+    "declared": 63,
     "synthesized": 19,
     "human": 16
   },
@@ -265,13 +265,22 @@
         "ko": "텍스트 스타일 \"Mirco Text/10pt Semibold\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.).",
         "en": "The line-height unit of text style \"Mirco Text/10pt Semibold\" is unknown, so no line height was added (No unit says whether it is a percent or pixels. The size of the number alone is not used to guess.)."
       }
+    },
+    {
+      "name": "type-body-copy-14pt-semibold",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": {
+        "ko": "텍스트 스타일 \"Body Copy/14pt Semibold\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.).",
+        "en": "The line-height unit of text style \"Body Copy/14pt Semibold\" is unknown, so no line height was added (No unit says whether it is a percent or pixels. The size of the number alone is not used to guess.)."
+      }
     }
   ],
   "studentPalette": true,
   "missingRoles": [],
   "figma": {
     "fileKey": "A55ar73zo2RFE6QUOLX8Ad",
-    "importedAt": "2026-11-24T05:47:04.230Z",
+    "importedAt": "2026-12-05T16:46:46.707Z",
     "variables": [
       {
         "figma": "Shade 01",
@@ -486,6 +495,17 @@
         "figma": "Neutral 04",
         "tier": "primitive",
         "token": "neutral-04",
+        "applied": true,
+        "how": {
+          "ko": "계층 선언 없음 → primitive",
+          "en": "no tier declared → primitive"
+        },
+        "hint": null
+      },
+      {
+        "figma": "Fills - Vibrant (Use Plus Lighter | Darker)/Tertiary",
+        "tier": "primitive",
+        "token": "fills-vibrant-use-plus-lighter-darker-tertiary",
         "applied": true,
         "how": {
           "ko": "계층 선언 없음 → primitive",
@@ -791,6 +811,21 @@
       "cssVar": "--color-neutral-04",
       "value": "#D3D3D3",
       "hex": "#D3D3D3",
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 Figma의 정확한 원시 색",
+        "en": "Exact raw color from your Figma"
+      }
+    },
+    {
+      "layer": "primitive",
+      "category": "COLOR",
+      "name": "fills-vibrant-use-plus-lighter-darker-tertiary",
+      "cssVar": "--color-fills-vibrant-use-plus-lighter-darker-tertiary",
+      "value": "#F2F2F2",
+      "hex": "#F2F2F2",
       "ref": null,
       "source": "declared",
       "confidence": 1,
@@ -1685,6 +1720,70 @@
         "en": "Figma text style \"Mirco Text/10pt Semibold\""
       },
       "typeScale": "mirco-text-10pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_SIZE",
+      "name": "type-body-copy-14pt-semibold",
+      "cssVar": "--text-type-body-copy-14pt-semibold",
+      "value": "14px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/14pt Semibold\"",
+        "en": "Figma text style \"Body Copy/14pt Semibold\""
+      },
+      "typeScale": "body-copy-14pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_WEIGHT",
+      "name": "type-body-copy-14pt-semibold",
+      "cssVar": "--font-weight-type-body-copy-14pt-semibold",
+      "value": "590",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/14pt Semibold\"",
+        "en": "Figma text style \"Body Copy/14pt Semibold\""
+      },
+      "typeScale": "body-copy-14pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_FAMILY",
+      "name": "type-body-copy-14pt-semibold",
+      "cssVar": "--font-type-body-copy-14pt-semibold",
+      "value": "\"SF Pro\", var(--font-sans)",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/14pt Semibold\"",
+        "en": "Figma text style \"Body Copy/14pt Semibold\""
+      },
+      "typeScale": "body-copy-14pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "LETTER_SPACING",
+      "name": "type-body-copy-14pt-semibold",
+      "cssVar": "--tracking-type-body-copy-14pt-semibold",
+      "value": "0px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/14pt Semibold\"",
+        "en": "Figma text style \"Body Copy/14pt Semibold\""
+      },
+      "typeScale": "body-copy-14pt-semibold"
     },
     {
       "layer": "semantic",

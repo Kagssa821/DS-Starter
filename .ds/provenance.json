@@ -1,7 +1,7 @@
 {
   "level": "L2a",
-  "sourceHash": "4a035a0b322ecb5e",
-  "generatedAt": "2026-11-24T05:47:04.338Z",
+  "sourceHash": "b0eaf1947ef152f6",
+  "generatedAt": "2026-12-05T16:46:46.859Z",
   "ownership": {
     "tokenValue": "figma",
     "tokenName": "figma",
@@ -176,6 +176,12 @@
       "layer": "layout",
       "confidence": 0.5,
       "reason": "텍스트 스타일 \"Mirco Text/10pt Semibold\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.)."
+    },
+    {
+      "name": "type-body-copy-14pt-semibold",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": "텍스트 스타일 \"Body Copy/14pt Semibold\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.)."
     }
   ],
   "tokens": {
@@ -275,6 +281,11 @@
       "reason": "학생 Figma의 정확한 원시 색"
     },
     "COLOR:neutral-04": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "학생 Figma의 정확한 원시 색"
+    },
+    "COLOR:fills-vibrant-use-plus-lighter-darker-tertiary": {
       "source": "declared",
       "confidence": 1,
       "reason": "학생 Figma의 정확한 원시 색"
@@ -563,6 +574,26 @@
       "source": "declared",
       "confidence": 1,
       "reason": "Figma 텍스트 스타일 \"Mirco Text/10pt Semibold\""
+    },
+    "FONT_SIZE:type-body-copy-14pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body Copy/14pt Semibold\""
+    },
+    "FONT_WEIGHT:type-body-copy-14pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body Copy/14pt Semibold\""
+    },
+    "FONT_FAMILY:type-body-copy-14pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body Copy/14pt Semibold\""
+    },
+    "LETTER_SPACING:type-body-copy-14pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body Copy/14pt Semibold\""
     },
     "COLOR:bg": {
       "source": "human",

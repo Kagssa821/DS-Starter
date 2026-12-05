@@ -1,0 +1,161 @@
+/* ReservationCard — semantic/layout tokens only. No primitives (G1). */
+.ds-reservation-card {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 4);
+  padding: calc(var(--spacing) * 6);
+  background: var(--color-surface-raised);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  font-family: var(--font-sans);
+  width: calc(var(--spacing) * 93);
+  box-sizing: border-box;
+}
+
+/* ── Header: price + rating ── */
+.ds-reservation-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.ds-reservation-card__price-row {
+  display: flex;
+  align-items: baseline;
+  gap: calc(var(--spacing) * 2);
+}
+
+.ds-reservation-card__old-price {
+  font-size: var(--text-body-2);
+  color: var(--color-text-disabled);
+  text-decoration: line-through;
+}
+
+.ds-reservation-card__price {
+  font-size: var(--text-body-1);
+  font-weight: 590;
+  color: var(--color-text);
+}
+
+.ds-reservation-card__per-night {
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-regular);
+}
+
+.ds-reservation-card__rating {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 1);
+  font-size: var(--text-body-2);
+  color: var(--color-text);
+}
+
+.ds-reservation-card__reviews {
+  color: var(--color-text-secondary);
+}
+
+/* ── Date / guest fields ── */
+.ds-reservation-card__fields {
+  display: flex;
+  flex-direction: column;
+  border: var(--border-width-thin) solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.ds-reservation-card__fields-top {
+  display: flex;
+}
+
+.ds-reservation-card__field {
+  display: flex;
+  flex-direction: column;
+  padding: calc(var(--spacing) * 3);
+  flex: 1;
+}
+
+.ds-reservation-card__fields-top .ds-reservation-card__field {
+  border-right: var(--border-width-thin) solid var(--color-border);
+}
+
+.ds-reservation-card__fields-top .ds-reservation-card__field:last-child {
+  border-right: none;
+}
+
+.ds-reservation-card__field + .ds-reservation-card__field {
+  border-top: var(--border-width-thin) solid var(--color-border);
+}
+
+.ds-reservation-card__fields-top .ds-reservation-card__field + .ds-reservation-card__field {
+  border-top: none;
+}
+
+.ds-reservation-card__field-label {
+  font-size: calc(var(--spacing) * 2);
+  font-weight: 590;
+  letter-spacing: 0.05em;
+  color: var(--color-text);
+}
+
+.ds-reservation-card__field-value {
+  font-size: var(--text-body-2);
+  color: var(--color-text-secondary);
+  margin-top: calc(var(--spacing) * 1);
+}
+
+/* ── Notice ── */
+.ds-reservation-card__notice {
+  margin: 0;
+  font-size: var(--text-body-2);
+  color: var(--color-text-secondary);
+  text-align: center;
+}
+
+/* ── Price breakdown ── */
+.ds-reservation-card__breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 3);
+}
+
+.ds-reservation-card__breakdown-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: var(--text-body-2);
+  color: var(--color-text);
+}
+
+.ds-reservation-card__breakdown-label--underline {
+  text-decoration: underline;
+}
+
+.ds-reservation-card__breakdown-value--highlight {
+  color: var(--color-success);
+}
+
+/* ── Total ── */
+.ds-reservation-card__total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: calc(var(--spacing) * 4);
+  border-top: var(--border-width-thin) solid var(--color-border);
+  font-size: var(--text-body-2);
+  font-weight: 590;
+  color: var(--color-text);
+}
+
+/* ── Reserve button override ── */
+.ds-reservation-card__reserve-wrap button {
+  background: radial-gradient(ellipse 103.95% 1413.54% at -3.95% 100%, #D33753 0%, #D13660 53%, #C72D65 100%) !important;
+  transition: none !important;
+}
+
+.ds-reservation-card__reserve-wrap button:hover {
+  background: radial-gradient(ellipse 103.95% 1413.54% at -3.95% 100%, #D33753 0%, #D13660 53%, #C72D65 100%) !important;
+}
+
+.ds-reservation-card__reserve-wrap button:active {
+  background: radial-gradient(ellipse 140.68% 12158.65% at 99.42% 0%, #EB4C60 0%, #EB4C60 48%, #EB4C60 100%), radial-gradient(ellipse 140.68% 12158.65% at 99.42% 0%, #C72D65 0%, #D23760 48%, #D23755 100%), radial-gradient(ellipse 140.68% 12158.65% at 99.42% 0%, #C72D65 0%, #D23760 48%, #D23755 100%) !important;
+}

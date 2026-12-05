@@ -9,8 +9,8 @@
 
 ### Token intent
 
-- Main action: [NEEDS CLARIFICATION: What should the main action color be used for?]
-- Text: [NEEDS CLARIFICATION: What should the text colors be used for?]
+- Main action: Resolved by Figma tokens (imported via `pnpm ds:figma`)
+- Text: Resolved by Figma tokens (imported via `pnpm ds:figma`)
 - Notes from the documents: Colors and fonts come from the Figma file.
 
 ### Parts
@@ -30,6 +30,7 @@
 | DestinationCard | Build from Figma — horizontally scrolling destination cards | Story 1 |
 | PhotoGallery | Build from Figma (node 340-6330) — 1-big-plus-4-small photo grid with Show all button | Story 3 |
 | ReservationCard | Build from Figma (node 238-2547) — booking card with date/guest pickers and price breakdown | Story 3 |
+| Navigation | Build from Figma (node 239-2831) — top bar with logo, search pill ("Anywhere" / "Any week" / "Add guests"), globe button and menu button | Story 1, Story 3 |
 
 ## Website
 
@@ -46,7 +47,7 @@
 
 | Section | Parts | Copy (exact words) |
 |---|---|---|
-| Header | Logo (image), Link, IconButton, Icon, Text | "Become a Host", "EN" |
+| Header | Navigation (build from Figma, node 239-2831) | Search pill: "Anywhere", "Any week", "Add guests". "Become a Host" |
 | Hero | Tabs, SearchBar (build from Figma) | Title: "Start Your Trip with Airbnb". Tabs: "All" (selected), "Hotels", "Experience", "Services". Search fields: "Where" / "Search destinations", "Check-in & out" / "Add dates", "How many guest" / "Add guests" |
 | Destinations for you | DestinationCard (build from Figma) | Destination title and description, "Checks more ->" |
 | Popular Seoul neighborhoods | Tag, ListingCard | Title: "Popular Seoul neighborhoods". Chips: "Hotels" (selected), "Motel", "Guesthouse", "Resort" |
@@ -59,12 +60,12 @@
 
 | Section | Parts | Copy (exact words) |
 |---|---|---|
-| Header | Logo (image), Link, IconButton, Icon, Text | Search pill: "Anywhere", "Any week", "Add guests". "Become a Host" |
+| Header | Navigation (build from Figma, node 239-2831) | Search pill: "Anywhere", "Any week", "Add guests". "Become a Host" |
 | Title row | Text, Button, IconButton | "Private courtyard hanok near Gyeongbokgung 3BR/2BA". Buttons: "Share", "Save" |
 | Photos | PhotoGallery (build from Figma, node 340-6330) | Button: "Show all" |
 | Summary | Text | "Entire villa in Seoul, South Korea", "6 guests · 3 bedrooms · 6 beds · 2 bathrooms" |
 | Guest favourite box | Icon, Text | "Guest favourite", "One of the most loved homes on Airbnb, according to guests", "4.98", "487", "Reviews" |
-| Highlights | Icon, Text | "Top 10% of homes", "Near Anmok Beach", "Roomy home with a full kitchen", "Guests praise the cleanliness", "Hosted by [NEEDS CLARIFICATION: host name is left out for privacy]", "Superhost", "6 years hosting". Link: "Learn more about summaries" |
+| Highlights | Icon, Text | "Top 10% of homes", "Near Anmok Beach", "Roomy home with a full kitchen", "Guests praise the cleanliness", "Hosted by Host", "Superhost", "6 years hosting". Link: "Learn more about summaries" |
 | Translation notice | Text | "Some info has been automatically translated.", "Show original" |
 | About this place | Text, Button | Stay description text. Button: "Show more" |
 | Where you'll sleep | Card | Title: "Where you'll sleep". Bedrooms: "Bedroom 1" / "1 queen bed", "Bedroom 2" / "1 queen bed" |

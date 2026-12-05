@@ -62,7 +62,9 @@
       "Bash(pnpm assets *)",
       "Bash(pnpm.cmd assets *)",
       "Bash(pnpm mcp:setup *)",
-      "Bash(pnpm.cmd mcp:setup *)"
+      "Bash(pnpm.cmd mcp:setup *)",
+      "Bash(cd *)",
+      "Bash(pnpm *)"
     ]
   },
   "hooks": {

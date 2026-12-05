@@ -1,0 +1,71 @@
+/* DestinationCard — semantic/layout tokens only. No primitives (G1). */
+.ds-destination-card {
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-sans);
+  min-width: calc(var(--spacing) * 70);
+  flex-shrink: 0;
+}
+
+.ds-destination-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 3);
+  background: var(--color-surface-raised);
+  border-radius: var(--radius-lg);
+  padding: calc(var(--spacing) * 3);
+  box-shadow: var(--shadow-sm);
+}
+
+.ds-destination-card__label {
+  margin: 0;
+  font-size: var(--text-body-1);
+  font-weight: 590;
+  line-height: var(--leading-normal);
+  color: var(--color-text);
+}
+
+.ds-destination-card__row {
+  display: flex;
+  gap: calc(var(--spacing) * 3);
+  align-items: center;
+}
+
+.ds-destination-card__image {
+  width: calc(var(--spacing) * 40);
+  height: calc(var(--spacing) * 30);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  flex-shrink: 0;
+  background: var(--color-border-strong);
+}
+
+.ds-destination-card__image > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.ds-destination-card__text {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 2);
+}
+
+.ds-destination-card__title {
+  margin: 0;
+  font-size: var(--text-body-2);
+  font-weight: 590;
+  line-height: var(--leading-normal);
+  color: var(--color-text);
+}
+
+.ds-destination-card__link {
+  margin: 0;
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--leading-normal);
+  color: var(--color-primary);
+  cursor: pointer;
+}

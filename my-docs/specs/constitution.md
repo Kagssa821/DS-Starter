@@ -2,7 +2,7 @@
 
 ## Project
 
-- Name: [NEEDS CLARIFICATION: What is the name of this website?]
+- Name: Airbnb Clone
 - In one sentence: A vacation rental marketplace
 
 ## Audience
@@ -28,7 +28,7 @@
 
 ## Out of scope
 
-- [NEEDS CLARIFICATION: What features or pages are out of scope? (left blank for now)]
+- Nothing out of scope
 
 ## Kit rules
 
