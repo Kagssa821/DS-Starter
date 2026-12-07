@@ -64,7 +64,15 @@
       "Bash(pnpm mcp:setup *)",
       "Bash(pnpm.cmd mcp:setup *)",
       "Bash(cd *)",
-      "Bash(pnpm *)"
+      "Bash(pnpm *)",
+      "Bash(node *)",
+      "Bash(del *)",
+      "Bash(findstr *)",
+      "Bash(timeout *)",
+      "Bash(type *)",
+      "Bash(mv *)",
+      "Bash(ren *)",
+      "Bash(copy *)"
     ]
   },
   "hooks": {

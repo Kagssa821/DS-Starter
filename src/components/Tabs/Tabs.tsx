@@ -11,6 +11,7 @@ export interface TabItem {
   id: string;
   label: string;
   content: ReactNode;
+  icon?: ReactNode;
   disabled?: boolean;
 }
 
@@ -99,6 +100,7 @@ export const Tabs = forwardRef<HTMLDivElement, TabsProps>(function Tabs(
               onClick={() => select(item.id)}
               onKeyDown={(e) => onKeyDown(e, i)}
             >
+              {item.icon && <span className="ds-tabs__icon">{item.icon}</span>}
               {item.label}
             </button>
           );

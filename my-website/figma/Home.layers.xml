@@ -1,3 +1,7 @@
+Currently selected nodes:
+- 330:5025: Home
+
+
 <frame id="330:5025" name="Home" x="4051" y="5214" width="1440" height="3610">
   <frame id="330:5026" name="Navigation" x="0" y="0" width="1440" height="80">
     <frame id="330:5027" name="Login" x="1054" y="21" width="306" height="38">

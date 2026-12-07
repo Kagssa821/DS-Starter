@@ -1,7 +1,1 @@
-{
-  "schema_version": 1,
-  "entry": null,
-  "title": null,
-  "locale": "en",
-  "routes": []
-}
+{"schema_version":2,"title":"AirbnbClone","locale":"en","pages":[{"name":"Home","path":"/","entry":"my-website/pages/HomePage.tsx","title":"Start Your Trip with Airbnb"},{"name":"ListingDetail","path":"/listing","entry":"my-website/pages/ListingDetailPage.tsx","title":"Private courtyard hanok near Gyeongbokgung 3BR/2BA"}],"routes":["/","/listing"]}

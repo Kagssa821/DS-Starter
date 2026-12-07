@@ -58,7 +58,7 @@
 .ds-reservation-card__fields {
   display: flex;
   flex-direction: column;
-  border: var(--border-width-thin) solid var(--color-border);
+  border: var(--border-width-thin) solid var(--color-text-secondary);
   border-radius: var(--radius-md);
   overflow: hidden;
 }
@@ -75,7 +75,7 @@
 }
 
 .ds-reservation-card__fields-top .ds-reservation-card__field {
-  border-right: var(--border-width-thin) solid var(--color-border);
+  border-right: var(--border-width-thin) solid var(--color-text-secondary);
 }
 
 .ds-reservation-card__fields-top .ds-reservation-card__field:last-child {
@@ -83,7 +83,7 @@
 }
 
 .ds-reservation-card__field + .ds-reservation-card__field {
-  border-top: var(--border-width-thin) solid var(--color-border);
+  border-top: var(--border-width-thin) solid var(--color-text-secondary);
 }
 
 .ds-reservation-card__fields-top .ds-reservation-card__field + .ds-reservation-card__field {
@@ -146,16 +146,17 @@
   color: var(--color-text);
 }
 
-/* ── Reserve button override ── */
+/* ── Reserve button gradient ── */
 .ds-reservation-card__reserve-wrap button {
-  background: radial-gradient(ellipse 103.95% 1413.54% at -3.95% 100%, #D33753 0%, #D13660 53%, #C72D65 100%) !important;
+  background-image: var(--gradient-card-1);
+  background-size: cover;
   transition: none !important;
 }
 
 .ds-reservation-card__reserve-wrap button:hover {
-  background: radial-gradient(ellipse 103.95% 1413.54% at -3.95% 100%, #D33753 0%, #D13660 53%, #C72D65 100%) !important;
+  background-image: var(--gradient-card-1);
 }
 
 .ds-reservation-card__reserve-wrap button:active {
-  background: radial-gradient(ellipse 140.68% 12158.65% at 99.42% 0%, #EB4C60 0%, #EB4C60 48%, #EB4C60 100%), radial-gradient(ellipse 140.68% 12158.65% at 99.42% 0%, #C72D65 0%, #D23760 48%, #D23755 100%), radial-gradient(ellipse 140.68% 12158.65% at 99.42% 0%, #C72D65 0%, #D23760 48%, #D23755 100%) !important;
+  background-image: var(--gradient-card-1);
 }

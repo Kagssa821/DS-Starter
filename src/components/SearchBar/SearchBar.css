@@ -1,0 +1,59 @@
+/* SearchBar — semantic/layout tokens only. No primitives (G1). */
+.ds-search-bar {
+  display: flex;
+  align-items: center;
+  background: var(--color-surface-raised);
+  border: 1px solid var(--color-neutral-04);
+  border-radius: var(--radius-full);
+  padding: 0 calc(var(--spacing) * 1.5);
+  font-family: var(--font-sans);
+}
+
+/* ── Field sections ── */
+.ds-search-bar__field {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 1);
+  padding: calc(var(--spacing) * 3.5) calc(var(--spacing) * 6);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.ds-search-bar__label {
+  font-size: var(--text-type-body-copy-12pt-regular);
+  font-weight: 590;
+  line-height: var(--leading-normal);
+  color: var(--color-text);
+}
+
+.ds-search-bar__placeholder {
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--leading-normal);
+  color: var(--color-text-secondary);
+}
+
+/* ── Separator ── */
+.ds-search-bar__separator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: rotate(90deg);
+  flex-shrink: 0;
+}
+
+/* ── Search button ── */
+.ds-search-bar__button {
+  width: calc(var(--spacing) * 12);
+  height: calc(var(--spacing) * 12);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ds-search-bar__button svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}

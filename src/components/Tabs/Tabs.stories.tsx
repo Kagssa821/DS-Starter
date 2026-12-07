@@ -35,6 +35,21 @@ export const Contained: Story = {
   args: { variant: "contained" },
 };
 
+/** Tabs with icons - Service tab style (Figma 322:2358) */
+export const WithIcons: Story = {
+  args: {
+    variant: "line",
+    size: "md",
+    items: [
+      { id: "all", label: "All", icon: <span style={{ fontSize: 24 }}>🏠</span>, content: null },
+      { id: "homes", label: "Homes", icon: <span style={{ fontSize: 24 }}>🏡</span>, content: null },
+      { id: "hotels", label: "Hotels", icon: <span style={{ fontSize: 24 }}>🏨</span>, content: null },
+      { id: "experience", label: "Experience", icon: <span style={{ fontSize: 24 }}>🎯</span>, content: null },
+      { id: "services", label: "Services", icon: <span style={{ fontSize: 24 }}>🔧</span>, content: null },
+    ],
+  },
+};
+
 /** Every Figma variant side by side, to compare with Figma — Variant × Size. */
 export const Matrix: Story = {
   parameters: { controls: { disable: true } },

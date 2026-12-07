@@ -26,7 +26,7 @@
   padding: calc(var(--spacing) * 2.5) calc(var(--spacing) * 4);
   border: 0;
   background: transparent;
-  color: var(--color-text-secondary);
+  color: #FFFFFF;
   font: inherit;
   font-size: var(--text-body-2);
   font-weight: var(--font-weight-medium);
@@ -35,7 +35,29 @@
   transition: color var(--duration-fast) var(--ease-standard);
 }
 
-.ds-tabs__tab:hover:not(:disabled) { color: var(--color-text); }
+.ds-tabs__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 62px;
+  height: 62px;
+  margin: 0 auto calc(var(--spacing) * 3);
+  background: #FFFFFF;
+  border-radius: var(--radius-lg);
+  box-shadow: 0px 0px 2px rgba(0,0,0,0.25);
+}
+
+.ds-tabs__icon img,
+.ds-tabs__icon svg {
+  width: 48px;
+  height: 48px;
+}
+
+.ds-tabs__tab:hover:not(:disabled) .ds-tabs__icon {
+  background: var(--color-accent-01);
+}
+
+.ds-tabs__tab:hover:not(:disabled) { color: #FF385C; }
 
 .ds-tabs__tab:focus-visible {
   outline: 2px solid var(--color-primary);
@@ -48,7 +70,12 @@
 }
 
 /* 선택 상태를 색만으로 전달하지 않는다 — 밑줄(또는 채움)을 함께 둔다. */
-.ds-tabs__tab[aria-selected="true"] { color: var(--color-primary); }
+.ds-tabs__tab[aria-selected="true"] { color: #F7F7F7; }
+
+.ds-tabs__tab[aria-selected="true"] .ds-tabs__icon {
+  background: var(--color-accent-01);
+  border: 2px solid var(--color-accent-02);
+}
 
 .ds-tabs--line .ds-tabs__tab[aria-selected="true"]::after {
   content: "";
@@ -57,7 +84,7 @@
   right: 0;
   bottom: calc(var(--border-width-thin) * -1);
   height: calc(var(--spacing) * 0.5);
-  background: var(--color-primary);
+  background: #F7F7F7;
 }
 
 .ds-tabs--vertical.ds-tabs--line .ds-tabs__tab[aria-selected="true"]::after {
