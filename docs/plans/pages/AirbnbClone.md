@@ -1,7 +1,7 @@
 ---
 kind: page
 site: AirbnbClone
-revision: 27
+revision: 34
 status: approved
 source_ref: my-docs/specs/plan.md; my-website/figma/Home.png; my-website/figma/ListingDetail.png
 facts_complete: true
@@ -31,8 +31,8 @@ open_questions: 0
       "tokensHash": "c8c2091425e7fd03d9c24267cfd26cdc968f5dc5f54a055cc7a68ed5fa7e8149"
     },
     "Tabs": {
-      "codeHash": "17af55844dab84a292b5a4b3ea3587668bca8655d20a3e1cb3856d96a4963ba4",
-      "cssHash": "0a09328c73b881c3275b61a03e9b0608101c65241adda164c5ffa3901f110398",
+      "codeHash": "67d9862f63e6a494e93819cf6e5eb05cd25d8c0ec29c3a2c0f7adcafefdd38f7",
+      "cssHash": "9897853ddc61439fa40e0b139b0216b9637642aa9e3f8fe1bc64cb81d7bcc3f6",
       "dependencyHash": "dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894",
       "tokensHash": "c8c2091425e7fd03d9c24267cfd26cdc968f5dc5f54a055cc7a68ed5fa7e8149"
     },
@@ -49,13 +49,13 @@ open_questions: 0
       "tokensHash": "c8c2091425e7fd03d9c24267cfd26cdc968f5dc5f54a055cc7a68ed5fa7e8149"
     },
     "Tag": {
-      "codeHash": "6942312f4c3e594dccfb359cd3a1a35588dcb9cd3817995dc4db473ba9b3a74b",
-      "cssHash": "a409b276e70a6b728991eadcc194764fd530b1abfbb1002bad4971885d816292",
+      "codeHash": "13c4f26e586db5f3c49b353356643581c92a62d9f4522ed74928c588ec9273c9",
+      "cssHash": "ef3aef53e175d684b81326cc5f05e3a6edcc194608d84b385fcd4e2ad46def6a",
       "dependencyHash": "dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894",
       "tokensHash": "c8c2091425e7fd03d9c24267cfd26cdc968f5dc5f54a055cc7a68ed5fa7e8149"
     },
     "ListingCard": {
-      "codeHash": "8a4e0b50be2db561940d6732a8d07eea8c1328c5edc9b7f9e7f74e6d86e2c1a2",
+      "codeHash": "7883c22085ab4c444cf87e1a54b5733ed01e668a4e54e274ee4f5bde21155406",
       "cssHash": "b4c134c9f6c2776449e2b4332a3fbd4075526fd16a562b98904e2ac33b7d4328",
       "dependencyHash": "46356529b9f08a57270fb0ddaaf080ddd6647047861dcdd9dffab4ab9022167d",
       "tokensHash": "c8c2091425e7fd03d9c24267cfd26cdc968f5dc5f54a055cc7a68ed5fa7e8149"

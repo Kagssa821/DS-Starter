@@ -33,6 +33,31 @@
   color: var(--color-text-secondary);
 }
 
+/* ── Input fields ── */
+.ds-search-bar__input {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: var(--font-sans);
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--leading-normal);
+  color: var(--color-text);
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  min-width: 0;
+  text-align: center;
+}
+
+.ds-search-bar__input::placeholder {
+  color: var(--color-text-secondary);
+}
+
+.ds-search-bar__input:focus {
+  outline: none;
+}
+
 /* ── Separator ── */
 .ds-search-bar__separator {
   display: flex;

@@ -1,4 +1,4 @@
-import { forwardRef } from "react";
+import { forwardRef, useState } from "react";
 import type { HTMLAttributes } from "react";
 import "./SearchBar.css";
 
@@ -9,6 +9,7 @@ export interface SearchBarProps extends HTMLAttributes<HTMLDivElement> {
   datesPlaceholder?: string;
   guestsLabel?: string;
   guestsPlaceholder?: string;
+  onSearch?: (where: string, dates: string, guests: string) => void;
 }
 
 export const SearchBar = forwardRef<HTMLDivElement, SearchBarProps>(function SearchBar(
@@ -19,18 +20,34 @@ export const SearchBar = forwardRef<HTMLDivElement, SearchBarProps>(function Sea
     datesPlaceholder = "Add dates",
     guestsLabel = "How many guest",
     guestsPlaceholder = "Add guests",
+    onSearch,
     className,
     ...rest
   },
   ref,
 ) {
+  const [whereValue, setWhereValue] = useState("");
+  const [datesValue, setDatesValue] = useState("");
+  const [guestsValue, setGuestsValue] = useState("");
+
   const classes = ["ds-search-bar", className].filter(Boolean).join(" ");
+
+  const handleSearchClick = () => {
+    onSearch?.(whereValue, datesValue, guestsValue);
+  };
 
   return (
     <div ref={ref} className={classes} data-testid="ds-search-bar" {...rest}>
       <div className="ds-search-bar__field ds-search-bar__field--where">
         <span className="ds-search-bar__label">{whereLabel}</span>
-        <span className="ds-search-bar__placeholder">{wherePlaceholder}</span>
+        <input
+          type="text"
+          className="ds-search-bar__input"
+          placeholder={wherePlaceholder}
+          value={whereValue}
+          onChange={(e) => setWhereValue(e.target.value)}
+          aria-label={whereLabel}
+        />
       </div>
 
       <div className="ds-search-bar__separator" aria-hidden="true">
@@ -41,7 +58,14 @@ export const SearchBar = forwardRef<HTMLDivElement, SearchBarProps>(function Sea
 
       <div className="ds-search-bar__field">
         <span className="ds-search-bar__label">{datesLabel}</span>
-        <span className="ds-search-bar__placeholder">{datesPlaceholder}</span>
+        <input
+          type="text"
+          className="ds-search-bar__input"
+          placeholder={datesPlaceholder}
+          value={datesValue}
+          onChange={(e) => setDatesValue(e.target.value)}
+          aria-label={datesLabel}
+        />
       </div>
 
       <div className="ds-search-bar__separator" aria-hidden="true">
@@ -52,16 +76,28 @@ export const SearchBar = forwardRef<HTMLDivElement, SearchBarProps>(function Sea
 
       <div className="ds-search-bar__field">
         <span className="ds-search-bar__label">{guestsLabel}</span>
-        <span className="ds-search-bar__placeholder">{guestsPlaceholder}</span>
+        <input
+          type="text"
+          className="ds-search-bar__input"
+          placeholder={guestsPlaceholder}
+          value={guestsValue}
+          onChange={(e) => setGuestsValue(e.target.value)}
+          aria-label={guestsLabel}
+        />
       </div>
 
-      <div className="ds-search-bar__button" aria-hidden="true">
+      <button
+        type="button"
+        className="ds-search-bar__button"
+        onClick={handleSearchClick}
+        aria-label="Search"
+      >
         <svg width="48" height="48" viewBox="0 0 32 32" fill="none">
           <circle cx="16" cy="16" r="16" fill="#FF385C" />
           <circle cx="15" cy="15" r="4" strokeWidth="2" stroke="white" />
           <line x1="21.2929" y1="21.7071" x2="17.0503" y2="17.4645" strokeWidth="2" stroke="white" />
         </svg>
-      </div>
+      </button>
     </div>
   );
 });

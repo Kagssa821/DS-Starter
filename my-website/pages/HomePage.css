@@ -159,14 +159,77 @@
   grid-template-columns: repeat(6, 1fr);
   gap: 12px 24px;
   margin: 24px 0;
+  text-align: left;
 }
 
 .page-Home__inspiration-links a {
   color: #222222;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  text-decoration: none;
+}
+
+.page-Home__inspiration-place {
+  font-size: 14px;
+  font-weight: 590;
+  color: var(--color-text, #222222);
+}
+
+.page-Home__inspiration-type {
+  font-size: 14px;
+  color: var(--color-text-secondary, #717171);
 }
 
 .page-Home__inspiration-links a:hover {
   color: var(--color-primary, #ff385c);
+}
+
+/* Inspiration tabs - gray default, black when selected */
+.page-Home__inspiration .ds-tabs__tab {
+  color: #717171;
+}
+
+.page-Home__inspiration .ds-tabs__tab:hover {
+  color: var(--color-primary, #ff385c);
+}
+
+.page-Home__inspiration .ds-tabs__tab[aria-selected="true"] {
+  color: #222222;
+}
+
+/* Inspiration Show more button - last grid item */
+.page-Home__inspiration-btn {
+  display: inline-flex !important;
+  flex-direction: row !important;
+  align-items: center;
+  gap: 6px;
+  color: #717171 !important;
+  font-size: 14px;
+  font-weight: 590;
+  text-decoration: none;
+  white-space: nowrap;
+  margin-left: 24px;
+}
+
+.page-Home__inspiration-btn svg {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.page-Home__inspiration-btn:hover {
+  color: var(--color-primary, #ff385c) !important;
+  text-decoration: underline;
+}
+
+.page-Home__inspiration-btn:active {
+  color: #222222 !important;
+}
+
+.page-Home__inspiration-btn svg {
+  width: 11px;
+  height: 7px;
 }
 
 /* Footer */

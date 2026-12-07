@@ -1,4 +1,4 @@
-// ds-page-plan: docs/plans/pages/AirbnbClone.md 2ca2e41612c35a194fba7525988d35f1bbb3f1213573bafb4e84c11edd00c72e
+// ds-page-plan: docs/plans/pages/AirbnbClone.md 77a8b03ab85fbc9e441de5068a6f879d8e83121ad19aeaa4e28e1cb96137c987
 import { imageUrl } from "@/assets/images";
 import { Button } from "@/components/Button";
 import { DestinationCard } from "@/components/DestinationCard";
@@ -28,23 +28,23 @@ export default function HomePage() {
   };
 
   const inspirationPlaces = [
-    "Washington",
-    "West Palm Beach",
-    "Savannah",
-    "Manhattan",
-    "Kansas City",
-    "Destin",
-    "Amsterdam",
-    "St. Petersburg",
-    "Las Vegas",
-    "Cartagena",
-    "Milan",
-    "Pocono Mountains",
-    "Sacramento",
-    "Jersey City",
-    "Broken Bow",
-    "Osaka",
-    "Sarasota",
+    { place: "Washington", type: "Apartment rentals" },
+    { place: "West Palm Beach", type: "Cottage rentals" },
+    { place: "Savannah", type: "Villa rentals" },
+    { place: "Manhattan", type: "Vacation rentals" },
+    { place: "Kansas City", type: "Apartment rentals" },
+    { place: "Destin", type: "House rentals" },
+    { place: "Amsterdam", type: "Cabin rentals" },
+    { place: "St. Petersburg", type: "Vacation rentals" },
+    { place: "Las Vegas", type: "House rentals" },
+    { place: "Cartagena", type: "Villa rentals" },
+    { place: "Milan", type: "Condo rentals" },
+    { place: "Pocono Mountains", type: "Monthly rentals" },
+    { place: "Sacramento", type: "Apartment rentals" },
+    { place: "Jersey City", type: "House rentals" },
+    { place: "Broken Bow", type: "Cottage rentals" },
+    { place: "Osaka", type: "House rentals" },
+    { place: "Sarasota", type: "House rentals" },
   ];
 
   return (
@@ -233,11 +233,19 @@ export default function HomePage() {
           defaultTab="popular"
         />
         <div className="page-Home__inspiration-links">
-          {inspirationPlaces.map((place) => (
-            <Link key={place}>{place}</Link>
+          {inspirationPlaces.map((item) => (
+            <Link key={item.place}>
+              <span className="page-Home__inspiration-place">{item.place}</span>
+              <span className="page-Home__inspiration-type">{item.type}</span>
+            </Link>
           ))}
+          <Link className="page-Home__inspiration-btn">
+            Show more
+            <svg width="11" height="7" viewBox="0 0 11 7" fill="none" aria-hidden="true">
+              <path d="M9.70703 0.707031L5.46953 4.94453C5.39943 5.01324 5.30519 5.05173 5.20703 5.05173C5.10887 5.05173 5.01463 5.01324 4.94453 4.94453L0.707031 0.707031" strokeWidth="2" stroke="#222222"/>
+            </svg>
+          </Link>
         </div>
-        <Button key="inspiration-btn" variant="secondary">Show more</Button>
       </section>
 
       <footer className="page-Home__section page-Home__footer" data-section="footer">

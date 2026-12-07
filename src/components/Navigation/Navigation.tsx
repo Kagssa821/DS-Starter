@@ -1,4 +1,4 @@
-import { type ReactNode, useId } from "react";
+import { type ReactNode, useId, useState } from "react";
 import { IconButton } from "@/components/IconButton";
 import "./Navigation.css";
 
@@ -8,7 +8,7 @@ export interface NavigationProps {
   /** Logo element (e.g. <img src="..." alt="Airbnb" />) */
   logo?: ReactNode;
   className?: string;
-  onSearchClick?: () => void;
+  onSearchClick?: (where: string, dates: string, guests: string) => void;
   onGlobeClick?: () => void;
   onMenuClick?: () => void;
 }
@@ -63,6 +63,13 @@ export function Navigation({
   onMenuClick,
 }: NavigationProps) {
   const isMain = type === "Main Navigation";
+  const [whereValue, setWhereValue] = useState("");
+  const [datesValue, setDatesValue] = useState("");
+  const [guestsValue, setGuestsValue] = useState("");
+
+  const handleSearchClick = () => {
+    onSearchClick?.(whereValue, datesValue, guestsValue);
+  };
 
   return (
     <nav
@@ -75,18 +82,39 @@ export function Navigation({
 
           <div className="ds-navigation__search-pill">
             <div className="ds-navigation__search-fields">
-              <span className="ds-navigation__field-label">Anywhere</span>
+              <input
+                type="text"
+                className="ds-navigation__field-input"
+                placeholder="Anywhere"
+                value={whereValue}
+                onChange={(e) => setWhereValue(e.target.value)}
+                aria-label="Where"
+              />
               <span className="ds-navigation__separator" aria-hidden="true" />
-              <span className="ds-navigation__field-label">Any week</span>
+              <input
+                type="text"
+                className="ds-navigation__field-input"
+                placeholder="Any week"
+                value={datesValue}
+                onChange={(e) => setDatesValue(e.target.value)}
+                aria-label="Dates"
+              />
               <span className="ds-navigation__separator" aria-hidden="true" />
-              <span className="ds-navigation__field-label ds-navigation__field-label--secondary">Add guests</span>
+              <input
+                type="text"
+                className="ds-navigation__field-input ds-navigation__field-input--secondary"
+                placeholder="Add guests"
+                value={guestsValue}
+                onChange={(e) => setGuestsValue(e.target.value)}
+                aria-label="Guests"
+              />
             </div>
             <button
               type="button"
               className="ds-navigation__search-icon-btn"
               aria-label="Search"
               data-testid="ds-iconbutton"
-              onClick={onSearchClick}
+              onClick={handleSearchClick}
             >
               <SearchIconSVG />
             </button>
@@ -140,7 +168,7 @@ export function Navigation({
             className="ds-navigation__search-btn"
             aria-label="Search"
             data-testid="ds-iconbutton"
-            onClick={onSearchClick}
+            onClick={handleSearchClick}
           >
             <SearchButtonSVG />
           </button>

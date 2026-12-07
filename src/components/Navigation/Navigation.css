@@ -57,6 +57,36 @@
   color: var(--color-neutral-08);
 }
 
+.ds-navigation__field-input {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: var(--font-sans);
+  font-size: var(--text-type-body-copy-12pt-regular);
+  font-weight: 590;
+  color: var(--color-text);
+  white-space: nowrap;
+  font-variation-settings: "wdth" 100;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  text-align: center;
+}
+
+.ds-navigation__field-input::placeholder {
+  color: var(--color-text);
+}
+
+.ds-navigation__field-input--secondary {
+  font-weight: 400;
+  color: var(--color-neutral-08);
+}
+
+.ds-navigation__field-input--secondary::placeholder {
+  color: var(--color-neutral-08);
+}
+
 .ds-navigation__separator {
   align-self: center;
   width: 0;
