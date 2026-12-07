@@ -131,10 +131,10 @@ export default function HomePage() {
           Popular Seoul neighborhoods
         </Text>
         <div className="page-Home__tags">
-          <Tag key="seoul-tags" tone="neutral">Hotels</Tag>
-          <Tag key="seoul-tag-motel" tone="neutral">Motel</Tag>
-          <Tag key="seoul-tag-guesthouse" tone="neutral">Guesthouse</Tag>
-          <Tag key="seoul-tag-resort" tone="neutral">Resort</Tag>
+          <Tag key="seoul-tags" tone="neutral" selectable selected>Hotels</Tag>
+          <Tag key="seoul-tag-motel" tone="neutral" selectable>Motel</Tag>
+          <Tag key="seoul-tag-guesthouse" tone="neutral" selectable>Guesthouse</Tag>
+          <Tag key="seoul-tag-resort" tone="neutral" selectable>Resort</Tag>
         </div>
         <div className="page-Home__cards-grid">
           <ListingCard
@@ -145,6 +145,7 @@ export default function HomePage() {
             dates={demoStay.dates}
             price={demoStay.price}
             rating={demoStay.rating}
+            onClick={() => { window.location.href = "/listing"; }}
           />
           {[2, 3, 4].map((i) => (
             <ListingCard
@@ -155,6 +156,7 @@ export default function HomePage() {
               dates={demoStay.dates}
               price={demoStay.price}
               rating={demoStay.rating}
+              onClick={() => { window.location.href = "/listing"; }}
             />
           ))}
         </div>
@@ -165,10 +167,10 @@ export default function HomePage() {
           Popular Kuala Lumpur neighborhoods
         </Text>
         <div className="page-Home__tags">
-          <Tag key="kl-tags" tone="neutral">Hotels</Tag>
-          <Tag key="kl-tag-motel" tone="neutral">Motel</Tag>
-          <Tag key="kl-tag-guesthouse" tone="neutral">Guesthouse</Tag>
-          <Tag key="kl-tag-resort" tone="neutral">Resort</Tag>
+          <Tag key="kl-tags" tone="neutral" selectable selected>Hotels</Tag>
+          <Tag key="kl-tag-motel" tone="neutral" selectable>Motel</Tag>
+          <Tag key="kl-tag-guesthouse" tone="neutral" selectable>Guesthouse</Tag>
+          <Tag key="kl-tag-resort" tone="neutral" selectable>Resort</Tag>
         </div>
         <div className="page-Home__cards-grid">
           {[1, 2, 3, 4].map((i) => (
@@ -180,6 +182,7 @@ export default function HomePage() {
               dates={demoStay.dates}
               price={demoStay.price}
               rating={demoStay.rating}
+              onClick={() => { window.location.href = "/listing"; }}
             />
           ))}
         </div>
@@ -190,10 +193,10 @@ export default function HomePage() {
           Popular Fukuoka neighborhoods
         </Text>
         <div className="page-Home__tags">
-          <Tag key="fukuoka-tags" tone="neutral">Hotels</Tag>
-          <Tag key="fukuoka-tag-motel" tone="neutral">Motel</Tag>
-          <Tag key="fukuoka-tag-guesthouse" tone="neutral">Guesthouse</Tag>
-          <Tag key="fukuoka-tag-resort" tone="neutral">Resort</Tag>
+          <Tag key="fukuoka-tags" tone="neutral" selectable selected>Hotels</Tag>
+          <Tag key="fukuoka-tag-motel" tone="neutral" selectable>Motel</Tag>
+          <Tag key="fukuoka-tag-guesthouse" tone="neutral" selectable>Guesthouse</Tag>
+          <Tag key="fukuoka-tag-resort" tone="neutral" selectable>Resort</Tag>
         </div>
         <div className="page-Home__cards-grid">
           {[1, 2, 3, 4].map((i) => (
@@ -205,6 +208,7 @@ export default function HomePage() {
               dates={demoStay.dates}
               price={demoStay.price}
               rating={demoStay.rating}
+              onClick={() => { window.location.href = "/listing"; }}
             />
           ))}
         </div>

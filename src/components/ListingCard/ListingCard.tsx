@@ -20,6 +20,8 @@ export interface ListingCardProps extends HTMLAttributes<HTMLDivElement> {
   favorite?: boolean;
   /** Favorite toggle callback */
   onFavorite?: (favorited: boolean) => void;
+  /** Click handler for card navigation */
+  onClick?: () => void;
 }
 
 export const ListingCard = forwardRef<HTMLDivElement, ListingCardProps>(function ListingCard(
